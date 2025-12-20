@@ -135,18 +135,18 @@ export default function DecisionsSketch() {
 
         p.keyPressed = () => {
           keysPressed.add(p.key);
-          if (p.keyCode === p.UP_ARROW) keysPressed.add("ArrowUp");
-          if (p.keyCode === p.DOWN_ARROW) keysPressed.add("ArrowDown");
-          if (p.keyCode === p.LEFT_ARROW) keysPressed.add("ArrowLeft");
-          if (p.keyCode === p.RIGHT_ARROW) keysPressed.add("ArrowRight");
+          if (p.keyCode === 38) keysPressed.add("ArrowUp");
+          if (p.keyCode === 40) keysPressed.add("ArrowDown");
+          if (p.keyCode === 37) keysPressed.add("ArrowLeft");
+          if (p.keyCode === 39) keysPressed.add("ArrowRight");
         };
 
         p.keyReleased = () => {
           keysPressed.delete(p.key);
-          if (p.keyCode === p.UP_ARROW) keysPressed.delete("ArrowUp");
-          if (p.keyCode === p.DOWN_ARROW) keysPressed.delete("ArrowDown");
-          if (p.keyCode === p.LEFT_ARROW) keysPressed.delete("ArrowLeft");
-          if (p.keyCode === p.RIGHT_ARROW) keysPressed.delete("ArrowRight");
+          if (p.keyCode === 38) keysPressed.delete("ArrowUp");
+          if (p.keyCode === 40) keysPressed.delete("ArrowDown");
+          if (p.keyCode === 37) keysPressed.delete("ArrowLeft");
+          if (p.keyCode === 39) keysPressed.delete("ArrowRight");
         };
       };
 
